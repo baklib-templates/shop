@@ -1,4 +1,79 @@
 {
+  "context_schema": {
+    "label": "Produkte und Hilfe",
+    "types": {
+      "product": {
+        "label": "Produkt",
+        "fields": {
+          "topics": {
+            "label": "Produktthemen"
+          },
+          "summary": {
+            "label": "Produktzusammenfassung"
+          },
+          "highlights": {
+            "label": "Produkthighlights"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Verwandte Produkte"
+          }
+        }
+      },
+      "article": {
+        "label": "Anleitungsartikel",
+        "fields": {
+          "topics": {
+            "label": "Artikelthemen"
+          },
+          "summary": {
+            "label": "Artikelzusammenfassung"
+          },
+          "key_points": {
+            "label": "Wesentliche Inhalte"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Verwandte Anleitungen"
+          }
+        }
+      },
+      "faq": {
+        "label": "Häufige Fragen",
+        "fields": {
+          "topics": {
+            "label": "Fragenthemen"
+          },
+          "summary": {
+            "label": "Fragenzusammenfassung"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Verwandte Fragen"
+          }
+        }
+      },
+      "video": {
+        "label": "Video",
+        "fields": {
+          "topics": {
+            "label": "Videothemen"
+          },
+          "summary": {
+            "label": "Videobeschreibung"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Verwandte Videos"
+          }
+        }
+      }
+    }
+  },
   "theme_label": "Shop",
   "theme_description": "Ein modernes Theme für Storefronts und Produkt-Help-Center: Handbücher, Video-Tutorials, FAQs und Downloads.",
   "settings_schema": {

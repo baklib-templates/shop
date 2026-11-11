@@ -1,4 +1,79 @@
 {
+  "context_schema": {
+    "label": "产品与帮助",
+    "types": {
+      "product": {
+        "label": "产品",
+        "fields": {
+          "topics": {
+            "label": "产品主题"
+          },
+          "summary": {
+            "label": "产品简介"
+          },
+          "highlights": {
+            "label": "产品要点"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "相关产品"
+          }
+        }
+      },
+      "article": {
+        "label": "说明文章",
+        "fields": {
+          "topics": {
+            "label": "文章主题"
+          },
+          "summary": {
+            "label": "文章摘要"
+          },
+          "key_points": {
+            "label": "主要内容"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "相关说明"
+          }
+        }
+      },
+      "faq": {
+        "label": "常见问题",
+        "fields": {
+          "topics": {
+            "label": "问题主题"
+          },
+          "summary": {
+            "label": "问题摘要"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "相关问题"
+          }
+        }
+      },
+      "video": {
+        "label": "视频",
+        "fields": {
+          "topics": {
+            "label": "视频主题"
+          },
+          "summary": {
+            "label": "视频说明"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "相关视频"
+          }
+        }
+      }
+    }
+  },
   "theme_label": "Shop",
   "theme_description": "电商产品知识库，帮助中心，视频、下载、FAQ 等在线教程。",
   "settings_schema": {

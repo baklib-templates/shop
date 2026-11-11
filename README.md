@@ -1,10 +1,19 @@
 # Baklib CMS — Shop theme
 
-A professional **product help center, product manual, operating instructions, video tutorial, and FAQ** theme for Baklib-powered sites. It ships with responsive templates, grouped product category listings, product manuals with tabbed sub-page content, download cards, FAQ accordion lists, search capabilities, and Tailwind CSS–based styling.
+[简体中文](README.zh-CN.md) | English
+
+This is a product help center (identifier `shop`, scope cms), with manuals as site pages from a home page through section shells to an article. Use it for product manuals, FAQs, tutorial videos, and downloads. Do not use it for a checkout store or a documentation library.
+
+| File | Read it to learn |
+| --- | --- |
+| [docs/README.md](docs/README.md) | Index of the docs |
+| [docs/overview.md](docs/overview.md) | What it is, and when to use it |
+| [docs/structure.md](docs/structure.md) | Home, section shells, and manuals |
+| [docs/schema.md](docs/schema.md) | Field ids, and which ones are writable |
+| [docs/usage.md](docs/usage.md) | How to set the site up |
+| [docs/activation.yml](docs/activation.yml) | Get-started arrangement recipe |
 
 Template Git URL: https://github.com/baklib-templates/shop
-
----
 
 ## Features
 

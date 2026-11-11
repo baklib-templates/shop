@@ -1,4 +1,79 @@
 {
+  "context_schema": {
+    "label": "Produits et aide",
+    "types": {
+      "product": {
+        "label": "Produit",
+        "fields": {
+          "topics": {
+            "label": "Thèmes du produit"
+          },
+          "summary": {
+            "label": "Résumé du produit"
+          },
+          "highlights": {
+            "label": "Points clés du produit"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Produits associés"
+          }
+        }
+      },
+      "article": {
+        "label": "Article d'aide produit",
+        "fields": {
+          "topics": {
+            "label": "Thèmes de l'article"
+          },
+          "summary": {
+            "label": "Résumé de l'article"
+          },
+          "key_points": {
+            "label": "Points principaux"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Guides associés"
+          }
+        }
+      },
+      "faq": {
+        "label": "Questions fréquentes",
+        "fields": {
+          "topics": {
+            "label": "Thèmes des questions"
+          },
+          "summary": {
+            "label": "Résumé de la question"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Questions associées"
+          }
+        }
+      },
+      "video": {
+        "label": "Vidéo",
+        "fields": {
+          "topics": {
+            "label": "Thèmes de la vidéo"
+          },
+          "summary": {
+            "label": "Description de la vidéo"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Vidéos associées"
+          }
+        }
+      }
+    }
+  },
   "theme_label": "Boutique",
   "theme_description": "Un thème moderne de vitrine et centre d’aide produit : manuels, tutoriels vidéo, FAQ et téléchargements.",
   "settings_schema": {

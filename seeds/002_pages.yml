@@ -22,8 +22,8 @@ pages:
             tags:
               - "Smart Beauty Devices"
             description: "Three-spectrum skin care with AI skin-type detection and personalized routines."
-            thumb_image_url: "images/demo/product1.png"
-            hero_image_url: "images/demo/product1_banner.png"
+            thumb_image_url: "images/demo/product-demo.jpg"
+            hero_image_url: "images/demo/hero.jpg"
             external_url: "https://example.com/shop/lumiglow"
             content: |
               <h2>Highlights</h2>
@@ -145,7 +145,7 @@ pages:
             tags:
               - "Smart Beauty Devices"
             description: "Dual hot/cold mist modes to refresh skin in 30 seconds."
-            thumb_image_url: "images/demo/product2.png"
+            thumb_image_url: "images/demo/product-demo.jpg"
             content: |
               <h2>Use cases</h2>
               <p>Use cold mist in the morning and warm mist at night with serum infusion mode.</p>
@@ -266,7 +266,7 @@ pages:
             tags:
               - "Smart Beauty Devices"
             description: "Up to 12,000 pulses per minute to help serums absorb into the stratum corneum."
-            thumb_image_url: "images/demo/product3.png"
+            thumb_image_url: "images/demo/product-demo.jpg"
             content: |
               <h2>How to use</h2>
               <ol>
@@ -387,8 +387,8 @@ pages:
             tags:
               - "Professional Makeup Tools"
             description: "Color algorithms remember your custom skin-tone formulas."
-            thumb_image_url: "images/demo/product4.png"
-            hero_image_url: "images/demo/product4_banner.png"
+            thumb_image_url: "images/demo/product-demo.jpg"
+            hero_image_url: "images/demo/hero.jpg"
             content: |
               <h2>Why ProBlend</h2>
               <p>Four magnetic zones for foundation, blush, highlight, and contour — recipes save automatically.</p>
@@ -509,7 +509,7 @@ pages:
             tags:
               - "Professional Makeup Tools"
             description: "Seven brushes for base, eyes, and detail work."
-            thumb_image_url: "images/demo/product5.png"
+            thumb_image_url: "images/demo/product-demo.jpg"
             content: |
               <h2>Kit contents</h2>
               <ul>
@@ -629,8 +629,8 @@ pages:
             tags:
               - "Professional Makeup Tools"
             description: "Micro-mist application for a natural satin finish."
-            thumb_image_url: "images/demo/product6.png"
-            hero_image_url: "images/demo/product6_banner.png"
+            thumb_image_url: "images/demo/product-demo.jpg"
+            hero_image_url: "images/demo/hero.jpg"
             content: |
               <h2>Features</h2>
               <p>High-pressure atomization turns foundation into fine particles for buildable coverage.</p>

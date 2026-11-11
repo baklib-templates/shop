@@ -1,10 +1,19 @@
 # Baklib CMS — 商城/产品主题（简体中文说明）
 
-面向 Baklib 站点的专业 **产品帮助中心、产品手册、操作说明、视频教程与常见问题（FAQ）** 主题：提供响应式页面设计、产品分类列表展示、带二级页签导航的产品详情页（支持说明书、FAQ、视频、下载等多页签切换）、下载资源卡片、FAQ 折叠列表、AI 搜索与 Tailwind CSS 内置样式。
+[English](README.md) | 简体中文
+
+这是产品帮助站（标识 `shop`，范围 cms），手册写在站点页面上：首页下面是栏目壳，正文是文章。适合产品手册、常见问题、教程视频和下载。不适合结账网店，也不适合产品文档。
+
+| 文件 | 读它是为了 |
+| --- | --- |
+| [docs/README.md](docs/README.md) | 分册目录 |
+| [docs/overview.md](docs/overview.md) | 是什么、什么场合用 |
+| [docs/structure.md](docs/structure.md) | 首页、栏目壳和手册 |
+| [docs/schema.md](docs/schema.md) | 字段 id，以及能不能改 |
+| [docs/usage.md](docs/usage.md) | 建站后怎么配 |
+| [docs/activation.yml](docs/activation.yml) | 快速开始的编排配方 |
 
 模板 git 地址：https://github.com/baklib-templates/shop
-
----
 
 ## 功能概览
 

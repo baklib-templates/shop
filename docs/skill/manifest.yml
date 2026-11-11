@@ -1,0 +1,139 @@
+skill:
+  version: 2
+  preset: shop
+  writer: site_pages
+  summary: 产品使用说明、下载、常见问题和视频，属于产品帮助站。
+  home:
+    template: index
+    hero_fields:
+    - description
+    slots: 0
+  navigation: {}
+  site_fields:
+  - logo_url
+  - avatar_url
+  - request_form_url
+  - robot_name
+  - ai_search_completed_text
+  - section_faqs_on
+  - section_faqs_title
+  - section_faqs_description
+  - section_faqs_menu
+  - section_products_on
+  - section_product_type
+  - section_product_title
+  - section_products_description
+  - product_categories
+  - section_topics_on
+  - section_topic_title
+  - section_topics_description
+  - topics_menu
+  - section_downloads_on
+  - section_downloads_title
+  - section_downloads_description
+  - section_downloads_slug
+  - section_contact_on
+  - section_contact_title
+  - email
+  - phone
+  - phone_name
+  - chat_url
+  - chat_name
+  - contact_url
+  - contact_name
+  - header_menu
+  - footer_menu
+  - company_info
+  page_types:
+  - template: downloads
+    role: downloads
+    writable:
+    - title
+    - description
+  - template: faqs
+    role: faqs
+    writable:
+    - title
+    - description
+  - template: index
+    role: index
+    writable:
+    - tags
+    - description
+    - hero_image_url
+    - text_color
+  - template: page
+    role: page
+    writable:
+    - title
+    - description
+    - content
+    - thumb_image_url
+    - tags
+  - template: post
+    role: post
+    writable:
+    - title
+    - description
+    - content
+    - tags
+  - template: product
+    role: product
+    writable:
+    - title
+    - description
+    - content
+    - thumb_image_url
+    - hero_image_url
+    - tags
+    - external_title
+    - external_url
+  - template: products
+    role: products
+    writable:
+    - title
+    - description
+  - template: search
+    role: search
+    writable: []
+  - template: tag
+    role: tag
+    writable: []
+  - template: video
+    role: video
+    writable:
+    - title
+    - youtube_id
+    - video_url
+    - description
+    - content
+    - tags
+  - template: videos
+    role: videos
+    writable:
+    - title
+    - description
+    - video_type
+  limits:
+    channels: 20
+    pages: 100
+  industries: []
+  content_model:
+    hierarchy:
+    - products
+    - product
+    - page
+    body_field: content
+    default_access: public
+    source_of_truth: site_pages
+    boundaries:
+    - 不提供购物车、支付或订单
+  customization:
+    mode: organization_candidate
+    protected:
+    - content_model
+    - source_references
+    - permissions
+    - identity
+    - forms
+    - dam_references

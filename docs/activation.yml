@@ -1,0 +1,16 @@
+apply: site_pages
+page_template: page
+ask_path: -/search
+arrangements:
+  - key: original
+    title: 手册沿用来源目录
+    description: 保留原来的目录层级，手册正文仍在对应栏目下。
+    rule: original
+  - key: top_folder
+    title: 每个顶层目录收成手册栏目
+    description: 每个顶层目录收成一个栏目壳，手册挂进去。
+    rule: top_folder
+  - key: flat
+    title: 手册正文集中到首页
+    description: 导入的手册正文都直接挂在首页下面。
+    rule: flat

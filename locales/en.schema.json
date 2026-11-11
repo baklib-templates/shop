@@ -1,4 +1,79 @@
 {
+  "context_schema": {
+    "label": "Products and help",
+    "types": {
+      "product": {
+        "label": "Product",
+        "fields": {
+          "topics": {
+            "label": "Product topics"
+          },
+          "summary": {
+            "label": "Product summary"
+          },
+          "highlights": {
+            "label": "Product highlights"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Related products"
+          }
+        }
+      },
+      "article": {
+        "label": "Guide article",
+        "fields": {
+          "topics": {
+            "label": "Article topics"
+          },
+          "summary": {
+            "label": "Article summary"
+          },
+          "key_points": {
+            "label": "Main points"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Related guides"
+          }
+        }
+      },
+      "faq": {
+        "label": "FAQ",
+        "fields": {
+          "topics": {
+            "label": "Question topics"
+          },
+          "summary": {
+            "label": "Question summary"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Related questions"
+          }
+        }
+      },
+      "video": {
+        "label": "Video",
+        "fields": {
+          "topics": {
+            "label": "Video topics"
+          },
+          "summary": {
+            "label": "Video description"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Related videos"
+          }
+        }
+      }
+    }
+  },
   "theme_label": "Shop",
   "theme_description": "building product help centers, product manuals, operating instructions, video tutorials and FAQs.",
   "settings_schema": {
