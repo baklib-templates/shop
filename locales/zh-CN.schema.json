@@ -74,7 +74,7 @@
       }
     }
   },
-  "theme_label": "Shop",
+  "theme_label": "Shop Support",
   "theme_description": "电商产品知识库，帮助中心，视频、下载、FAQ 等在线教程。",
   "settings_schema": {
     "recommendations": {

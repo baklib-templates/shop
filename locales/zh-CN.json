@@ -56,6 +56,12 @@
   "snippets": {
     "header": {
       "profile": "个人资料"
+    },
+    "contacts": {
+      "email": "邮件支持",
+      "phone": "服务热线",
+      "chat": "在线客服",
+      "form": "工单与联系表单"
     }
   },
   "templates": {

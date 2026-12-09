@@ -82,7 +82,7 @@ site.settings.header_menu 格式如下：
         :aria-expanded="expanded"
       >
         <span class="sr-only">Menu</span>
-        <i data-lucide="menu" class="w-6 h-6 text-text-primary-content"></i>
+        <i data-lucide="menu" class="w-6 h-6 text-primary-content"></i>
       </button>
 
       <!-- Mobile navigation -->
@@ -122,7 +122,7 @@ site.settings.header_menu 格式如下：
                     <a class="" href="{{ parent_menu[1] | default: '#' }}" :aria-expanded="open">{{ parent_menu[0] }}</a>
                     <button class="shrink-0 p-1" :aria-expanded="open" @click.prevent="open = !open">
                         <span class="sr-only">Show submenu for "Flyout Menu"</span>
-                        <i data-lucide="chevron-down" class="h-3 w-3 text-text-primary-content"></i>
+                        <i data-lucide="chevron-down" class="h-3 w-3 text-primary-content"></i>
                     </button>
                     <!-- 2nd level menu -->
                     <ul
@@ -232,7 +232,7 @@ site.settings.header_menu 格式如下：
             <input
               type="submit"
               value="{{ 'generic.signin' | t }}"
-              class="ml-4s's cursor-pointer rounded-full border border-primary-content/25 bg-primary-content/10 px-4 py-1.5 text-sm leading-tight text-primary-content shadow-sm backdrop-blur-sm hover:border-primary-content/40 hover:bg-primary-content/15"
+              class="ml-4 cursor-pointer rounded-full border border-primary-content/25 bg-primary-content/10 px-4 py-1.5 text-sm leading-tight text-primary-content shadow-sm backdrop-blur-sm hover:border-primary-content/40 hover:bg-primary-content/15"
               data-disable-with=" ... ">
           {% endform_tag %}
         {% endif %}

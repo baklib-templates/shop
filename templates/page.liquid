@@ -12,7 +12,7 @@
       <header class="py-2">
           <!-- Title and excerpt -->
           <div class="">
-            <h1 class="text-2xl md:text-3xl mb-4 base-content">
+            <h1 class="text-2xl md:text-3xl mb-4 text-base-content">
                 {{ page.settings.title }}
             </h1>
           </div>
@@ -21,8 +21,8 @@
               <div>&nbsp;</div>
               <div class="">
                   <div class="space-x-2">
-                    <span class="base-content/80"> {{ 'generic.published_at' | t}}：{{ page.published_at | date: "%Y-%m-%d" }}</span>
-                    <span class="base-content/80"> ·  {{ 'generic.visits' | t }}：{{ page.visits_count  }}</span>
+                    <span class="text-base-content/80"> {{ 'generic.published_at' | t}}：{{ page.published_at | date: "%Y-%m-%d" }}</span>
+                    <span class="text-base-content/80"> ·  {{ 'generic.visits' | t }}：{{ page.visits_count  }}</span>
                   </div>
               </div>
           </div>
@@ -41,7 +41,8 @@
       <!-- Sub Post Section -->
       <div class="flex justify-between">
         <!--Tags-->
-        {% if page.settings.tags.size > 0 %}
+        {% assign page_tags_count = page.settings.tags | size %}
+        {% if page.settings.tags and page_tags_count > 0 %}
           <div class="flex items-center py-4 mt-4 space-x-2 text-xs font-light md:mt-8 shrink-0 ">
               <p>{{ 'generic.tags' | t }}： </p>
               {% for tag in page.settings.tags %}

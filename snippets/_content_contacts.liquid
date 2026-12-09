@@ -14,7 +14,7 @@
                         <div class="flex-shrink-0 group block">
                             <i data-lucide="mail" class="mx-auto h-10 w-10 shrink-0 text-primary"></i>
                         </div>
-                        <h3 class="mt-6 text-lg font-medium text-base-content">Email</h3>
+                        <h3 class="mt-6 text-lg font-medium text-base-content">{{ 'snippets.contacts.email' | t: '邮件支持' }}</h3>
                         <p class="text-base-content/60 text-sm">{{ site.settings.email | default: '#' }}</p>
                     </div>
                 </a>
@@ -23,7 +23,7 @@
                         <div class="flex-shrink-0 group block">
                             <i data-lucide="phone" class="mx-auto h-10 w-10 shrink-0 text-primary"></i>
                         </div>
-                        <h3 class="mt-6 text-lg font-medium text-base-content">Call Us</h3>
+                        <h3 class="mt-6 text-lg font-medium text-base-content">{{ 'snippets.contacts.phone' | t: '服务热线' }}</h3>
                         <p class="text-base-content/60 text-sm">{{ site.settings.phone_name}} </p>
                     </div>
                 </a>
@@ -32,7 +32,7 @@
                         <div class="flex-shrink-0 group block">
                             <i data-lucide="message-circle" class="mx-auto h-10 w-10 shrink-0 text-primary"></i>
                         </div>
-                        <h3 class="mt-6 text-lg font-medium text-base-content">Chat</h3>
+                        <h3 class="mt-6 text-lg font-medium text-base-content">{{ 'snippets.contacts.chat' | t: '在线客服' }}</h3>
                         <p class="text-base-content/60 text-sm">{{ site.settings.chat_name }}</p>
                     </div>
                 </a>
@@ -41,7 +41,7 @@
                         <div class="flex-shrink-0 group block">
                             <i data-lucide="square-pen" class="mx-auto h-10 w-10 shrink-0 text-primary"></i>
                         </div>
-                        <h3 class="mt-6 text-lg font-medium text-base-content">Contact Form</h3>
+                        <h3 class="mt-6 text-lg font-medium text-base-content">{{ 'snippets.contacts.form' | t: '工单与联系表单' }}</h3>
                         <p class="text-base-content/60 text-sm">{{ site.settings.contact_name }}</p>
                     </div>
                 </a>

@@ -1,6 +1,6 @@
 
 {% render 'hero', page: page %}
-<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gag-4 xl:gap-8"></div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4 xl:gap-8"></div>
 
 <!-- FAQs Section -->
 {% if site.settings.section_faqs_on %}
@@ -14,7 +14,7 @@
                 {% endif %}
             </div>
             <!-- Cards Container -->
-            <div class="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-5 gag-4 md:gap-6 xl:gap-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-5 gap-4 md:gap-6 xl:gap-8">
                 {% for menu_line in section_faqs_menu %}
                 {%  assign p_menu_arr = menu_line | split: '{' %}
                 {%  assign parent_menu = p_menu_arr[0] | split: '[' %}
@@ -29,7 +29,7 @@
                         {% for second_menu in sub_menus %}
                             {%  assign second_menu_arr = second_menu | split: '[' %}
                             <li>
-                                <a class="hover:no-underline" href="{{ second_menu_arr[1] | default: '#'}}" target="_blank">
+                                <a class="hover:no-underline" href="{{ second_menu_arr[1] | default: '#'}}">
                                     <span class="whitespace-wrap hover:underline">{{ second_menu_arr[0] }}</span>
                                 </a>
                             </li>
@@ -38,7 +38,7 @@
                     </div>
                 {% else %}
                     <div class="">
-                        <a class="" href="{{ parent_menu[1] | default: '#'}}" target="_blank">{{ parent_menu[0] }}</a>
+                        <a class="" href="{{ parent_menu[1] | default: '#'}}">{{ parent_menu[0] }}</a>
                     </div>
                 {% endif %}
                 {% endfor %}

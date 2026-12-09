@@ -4,7 +4,7 @@
     "theme_name": "shop",
     "theme_label": "t:schema.theme_label",
     "theme_description": "t:schema.theme_description",
-    "theme_version": "2.0.0",
+    "theme_version": "2.0.1",
     "theme_syntax_version": "v2",
     "theme_scope": "cms",
     "theme_author": "Baklib",
@@ -249,14 +249,14 @@
         "id": "robot_name",
         "type": "text",
         "label": "t:schema.settings_schema.theme_defaults.settings.robot_name.label",
-        "default": "AI Assistant",
+        "default": "智能客服助手",
         "info": "t:schema.settings_schema.theme_defaults.settings.robot_name.info"
       },
       {
         "id": "ai_search_completed_text",
         "type": "text",
         "label": "t:schema.settings_schema.theme_defaults.settings.ai_search_completed_text.label",
-        "default": "Done.",
+        "default": "回答生成完毕。",
         "info": "t:schema.settings_schema.theme_defaults.settings.ai_search_completed_text.info"
       }
     ]
@@ -275,13 +275,13 @@
         "id": "section_faqs_title",
         "type": "text",
         "label": "t:schema.settings_schema.home_faqs.settings.section_faqs_title.label",
-        "default": "Browse by FAQs"
+        "default": "常见问题分类导览"
       },
       {
         "id": "section_faqs_description",
         "type": "text",
         "label": "t:schema.settings_schema.home_faqs.settings.section_faqs_description.label",
-        "default": "Frequently asked questions about our products and services."
+        "default": "按故障现象与维护阶段快速定位图文排障方案。"
       },
       {
         "id": "section_faqs_menu",
@@ -289,7 +289,7 @@
         "label": "t:schema.settings_schema.home_faqs.settings.section_faqs_menu.label",
         "rows": 10,
         "info": "t:schema.settings_schema.home_faqs.settings.section_faqs_menu.info",
-        "default": "Downloads[/downloads{Catalog1[/|Catalog2[/\nVideos[/videos{Catalog1[/|Catalog2[/\nProducts[/products{Catalog1[/|Catalog2[/\nFAQs[/faqs{Catalog1[/|Catalog2[/\nSitemap[/s/sitemap{Catalog1[/|Catalog2[/\n"
+        "default": "下载中心[/downloads{固件更新[/downloads|安装手册[/downloads\n视频教程[/videos{开箱视频[/videos|维保演示[/videos\n产品型号[/products{全部产品[/products|配件选购[/products\n常见问题[/faqs{全部问答[/faqs|保修政策[/faqs\n"
       }
     ]
   },
@@ -314,20 +314,20 @@
         "id": "section_product_title",
         "type": "text",
         "label": "t:schema.settings_schema.home_products.settings.section_product_title.label",
-        "default": "Browse by Product"
+        "default": "按产品查阅支持档案"
       },
       {
         "id": "section_products_description",
         "type": "text",
         "label": "t:schema.settings_schema.home_products.settings.section_products_description.label",
-        "default": "Browse our range of high-quality products."
+        "default": "浏览不同机型的说明书、固件包与配件维护指南。"
       },
       {
         "id": "product_categories",
         "type": "text",
         "label": "t:schema.settings_schema.home_products.settings.product_categories.label",
         "info": "t:schema.settings_schema.home_products.settings.product_categories.info",
-        "default": "Eyes|Lips|Face & Body|Sets & Kits|Pencils|Brushes|Accessories & Tools"
+        "default": "智能主机|核心配件|固件与软件|耗材保养"
       }
     ]
   },
@@ -345,13 +345,13 @@
         "id": "section_topic_title",
         "type": "text",
         "label": "t:schema.settings_schema.home_topics.settings.section_topic_title.label",
-        "default": "Browse by Topic"
+        "default": "热门服务专题"
       },
       {
         "id": "section_topics_description",
         "type": "text",
         "label": "t:schema.settings_schema.home_topics.settings.section_topics_description.label",
-        "default": "Find help by exploring different topics."
+        "default": "按使用场景浏览专题指引与操作建议。"
       },
       {
         "id": "topics_menu",
@@ -359,7 +359,7 @@
         "label": "t:schema.settings_schema.home_topics.settings.topics_menu.label",
         "rows": 10,
         "info": "t:schema.settings_schema.home_topics.settings.topics_menu.info",
-        "default": "FAQs[/faqs[some Q&A for all products\nVideos[/videos[the how-to video manuals\nDownloads[/downloads[product downloads and updates"
+        "default": "常见问题[/faqs[产品使用与售后排障问答汇总\n视频教程[/videos[开箱配置与日常维保视频指南\n下载中心[/downloads[产品说明书与固件升级包下载"
       }
     ]
   },
@@ -377,13 +377,13 @@
         "id": "section_downloads_title",
         "type": "text",
         "label": "t:schema.settings_schema.home_downloads.settings.section_downloads_title.label",
-        "default": "Browse by Downloads"
+        "default": "文档与固件下载"
       },
       {
         "id": "section_downloads_description",
         "type": "text",
         "label": "t:schema.settings_schema.home_downloads.settings.section_downloads_description.label",
-        "default": "Latest product launches, partnerships, and channel updates."
+        "default": "最新说明书、发行说明与安装图纸汇总。"
       },
       {
         "id": "section_downloads_slug",
@@ -408,25 +408,25 @@
         "id": "section_contact_title",
         "type": "text",
         "label": "t:schema.settings_schema.home_contact.settings.section_contact_title.label",
-        "default": "Contact Us"
+        "default": "联系技术支持"
       },
       {
         "id": "email",
         "type": "text",
         "label": "t:schema.settings_schema.home_contact.settings.email.label",
-        "default": "some@example.com"
+        "default": "support@example.com"
       },
       {
         "id": "phone",
         "type": "text",
         "label": "t:schema.settings_schema.home_contact.settings.phone.label",
-        "default": "1234567890"
+        "default": "400-800-0000"
       },
       {
         "id": "phone_name",
         "type": "text",
         "label": "t:schema.settings_schema.home_contact.settings.phone_name.label",
-        "default": "Monday-Friday, 10:00 AM - 6:00 PM EST"
+        "default": "周一至周日 09:00 - 21:00"
       },
       {
         "id": "chat_url",
@@ -438,7 +438,7 @@
         "id": "chat_name",
         "type": "text",
         "label": "t:schema.settings_schema.home_contact.settings.chat_name.label",
-        "default": "@google"
+        "default": "在线技术支持"
       },
       {
         "id": "contact_url",
@@ -463,7 +463,7 @@
         "label": "t:schema.settings_schema.header_footer.settings.header_menu.label",
         "rows": 10,
         "info": "t:schema.settings_schema.header_footer.settings.header_menu.info",
-        "default": "Home[/\nDownloads[/downloads\nVideos[/videos\nProducts[/products{Catalog1[/products/pro1|Catalog2[/products/pro2\nFAQs[/faqs\nSitemap[/s/sitemap"
+        "default": "首页[/\n产品[/products\n下载[/downloads\n视频[/videos\n常见问题[/faqs"
       },
       {
         "id": "footer_menu",
@@ -471,13 +471,13 @@
         "label": "t:schema.settings_schema.header_footer.settings.footer_menu.label",
         "rows": 10,
         "info": "t:schema.settings_schema.header_footer.settings.footer_menu.info",
-        "default": "Products[/products{Catalog1[/products/pro1|Catalog2[/products/pro2\nVideos[/videos\nDownloads[/downloads"
+        "default": "产品[/products\n视频[/videos\n下载[/downloads"
       },
       {
         "id": "company_info",
         "type": "text",
         "label": "t:schema.settings_schema.header_footer.settings.company_info.label",
-        "default": "&copy; 2025 Google Inc. All Rights Reserved."
+        "default": "© 2026 企业客户服务与支持中心 版权所有"
       },
       {
         "id": "friend_links",

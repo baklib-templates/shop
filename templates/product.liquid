@@ -21,13 +21,13 @@
       </div>
       <div class="flex justify-between">
         <div class="">
-          <h1 class="text-3xl md:text-5xl font-bold base-content">{{ page.settings.title }}</h1>
-          <p class="mt-2 text-sm base-content/80">{{ page.settings.description }}</p>
+          <h1 class="text-3xl md:text-5xl font-bold text-base-content">{{ page.settings.title }}</h1>
+          <p class="mt-2 text-sm text-base-content/80">{{ page.settings.description }}</p>
         </div>
         <div class="">
           {% if page.settings.external_url %}
             <div class="flex items-center justify-end">
-              <a href="{{ page.settings.external_url | default: '#' }}" target="_blank" rel="noopener noreferrer" class="text-primary-content bg-primary hover:bg-secondary focus:outline-none focus:ring-4 focus:ring-primary-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2">{{ page.settings.external_title | default: 'Shop Now' }}</a>
+              <a href="{{ page.settings.external_url | default: '#' }}" target="_blank" rel="noopener noreferrer" class="text-primary-content bg-primary hover:bg-secondary focus:outline-none focus:ring-4 focus:ring-primary-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2">{{ page.settings.external_title | default: '查看详情' }}</a>
             </div>
           {% endif %}
         </div>
